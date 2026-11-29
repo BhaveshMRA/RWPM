@@ -7,11 +7,13 @@ from pathlib import Path
 # Default layout (project root = parent of code/):
 #   work/      intermediate files (not shared)
 #   labeling/  labeling kit and gold set
-#   paper/results/  LaTeX tables and macros, picked up by paper/main.tex
+#   work/results/  tables, macros and figures of a run (compare with paper/results_sample_final/
+#                  or paper/results_full/); paper/results/ holds only the files the paper reads and is
+#                  never written by default, so a rerun cannot overwrite the numbers in the paper
 ROOT = Path(__file__).resolve().parent.parent
 WORK = Path(os.environ.get("SKILL_WORK", ROOT / "work"))
 LABEL_DIR = Path(os.environ.get("SKILL_LABELS", ROOT / "labeling"))
-RESULTS = Path(os.environ.get("SKILL_RESULTS", ROOT / "paper" / "results"))
+RESULTS = Path(os.environ.get("SKILL_RESULTS", ROOT / "work" / "results"))
 for d in (WORK, LABEL_DIR, RESULTS):
     d.mkdir(parents=True, exist_ok=True)
 

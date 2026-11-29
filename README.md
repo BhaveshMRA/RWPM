@@ -65,7 +65,9 @@ All scripts run from inside `code/`. They read and write three folders, which ca
 |---|---|---|
 | `SKILL_WORK` | `work/` | intermediate files (large, never committed) |
 | `SKILL_LABELS` | `labeling/` | pairs, sheets, gold set |
-| `SKILL_RESULTS` | `paper/results/` | tables, macros, figures |
+| `SKILL_RESULTS` | `work/results/` | tables, macros, figures of a run (compare with `paper/results_sample_final/` or `paper/results_full/`) |
+
+`paper/results/` holds exactly the files the compiled paper reads (copies of `paper/results_full/` and, for the sample statistics, of `paper/results_sample_final/`); no script writes there by default, so rerunning the pipeline cannot change the numbers in the paper.
 
 ## Part 1: sample run (labelling and evaluation)
 
@@ -169,7 +171,7 @@ python 20_blob_hash_check.py --db ../gitskills-sample/agent_skills_sample.db    
 python 21_taxonomy_suggest.py --db ../gitskills-sample/agent_skills_sample.db   # reproduces the 400 suggested sub-categories
 ```
 
-`paper/results/` holds the files the compiled paper reads; they are copies of the files in `paper/results_full/` (full release) and, for the sample statistics, of the sample run.
+`paper/results/` holds only the files the compiled paper reads (see Setup).
 
 ## Labelling
 
