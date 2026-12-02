@@ -86,11 +86,12 @@ owners $O_s$, folder $f_s$, bundled files $F_s$};
 \node[box, fill=gray!6, text width=4.15cm, anchor=north west] (train) at (-0.75,-5.0) {%
 \textbf{Training.} 400 gold pairs (82 derived, 240 template, 78 unrelated), balanced class weights; 5-fold stratified group cross-validation; final model refit on all 400 pairs.};
 \node[box, fill=gray!6, anchor=north west] (ex) at (3.75,-5.0) {%
-\textbf{Worked example} (full-release features, out-of-fold predictions)\\[1pt]
+\textbf{Worked examples} (full-release features, out-of-fold predictions)\\[1pt]
 \begin{tabular}{@{}l@{\;\;}c@{\;\;}c@{\;\;}c@{\;\;}c@{\;\;}c@{\;\;}l@{}}
- & shingle $J$ & distinct-line $J$ & boilerplate share & same name & same owner & predicted\\
-P0206 (gold: template) & 0.95 & 0.00 & 1.00 & 0 & 1 & template \checkmark\\
-P0087 (gold: derived)  & 0.37 & 0.00 & 1.00 & 0 & 0 & derived \checkmark\\
+Pair (human label) & shingle $J$ & distinct-line $J$ & boilerplate share & same name & same owner & predicted\\
+P0206 (template)  & 0.95 & 0.00 & 1.00 & 0 & 1 & template \checkmark\\
+P0087 (derived)   & 0.37 & 0.00 & 1.00 & 0 & 0 & derived \checkmark\\
+P0084 (unrelated) & 0.00 & 0.00 & 0.00 & 1 & 0 & unrelated \checkmark\\
 \end{tabular}};
 \end{tikzpicture}
 \end{document}
