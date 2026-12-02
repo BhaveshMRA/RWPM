@@ -54,7 +54,8 @@ def write_outputs(cand):
 
 if args.freeze_existing:
     pd.read_pickle(WORK / "candidates.pkl")[COLS].to_csv(FROZEN, index=False)
-    raise SystemExit(f"froze the existing candidates into {FROZEN}")
+    print(f"froze the existing candidates into {FROZEN}")
+    raise SystemExit(0)
 if FROZEN.exists() and not args.rebuild:
     # The LSA blocker uses randomised SVD, whose last digits depend on the machine.
     # Reloading the frozen record keeps the candidate set identical everywhere.
@@ -69,7 +70,8 @@ if FROZEN.exists() and not args.rebuild:
     flip = (a > b).values
     cand.loc[flip, ["sha_a", "sha_b"]] = cand.loc[flip, ["sha_b", "sha_a"]].values
     write_outputs(cand)
-    raise SystemExit(f"loaded {len(cand)} frozen candidate pairs from {FROZEN}")
+    print(f"loaded {len(cand)} frozen candidate pairs from {FROZEN}")
+    raise SystemExit(0)
 
 # MinHash LSH
 sh = [shingles(b) for b in skills["body"]]

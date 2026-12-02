@@ -52,7 +52,7 @@ python -m pip install -r requirements-full.txt
 
 Two datasets are used:
 
-- **Official sample** (13,000 distinct contents, same schema as the full release). Labels were drawn from it.
+- **Official sample** (13,000 distinct contents, same schema as the full release). Labels were drawn from it. Clone it inside the repository root, so that `../gitskills-sample` resolves from `code/`:
   ```bash
   git clone https://github.com/giuseppedestefanis/gitskills-sample
   cd gitskills-sample && unzip agent_skills_sample.zip && cd ..
@@ -144,7 +144,7 @@ caffeinate -i bash code/run_phase4_mac.sh ~/gitskills/agent_skills_release.db
 
 As for the validation kit, do not open `labeling/stress/pairs.csv` while labelling: it contains the model's predictions. It is committed only after scoring.
 
-GitSkills identifies files by their git blob hash (`file_sha` is the SHA-1 of the git blob of the content), as the copy network does, so the two join directly. The variant was compared with a rule fixed before the run: it replaces the k = 5 model only if its gold-set F1 is at least as high and fewer of the five largest all-links components join different skills.
+GitSkills identifies files by their git blob hash (`file_sha` is the SHA-1 of the git blob of the content), as the copy network does, so the two join directly. The variant was compared with a rule fixed before the run: it replaces the k = 5 model only if its gold-set F1 is at least as high and fewer of the five largest all-links components join different skills. It did not: its gold-set F1 was higher (0.96), but its largest component grew from 4,564 to 9,090 skills and all five largest components still join different skills, so the final model keeps k = 5.
 
 **Finding the edited relatives of a skill.** `find_relatives.py` applies the method of the paper to any skill: give it a skill folder (or its `SKILL.md`), and it lists the skills of the release that are probably edited copies or sources of it, with the probability of the RQ1 model. It uses the same two blockers, step 13's own feature code and the best RQ1 model, so it needs the work folder of a full-pipeline run (on the official sample, steps 10-13 and 6 take about ten minutes):
 
@@ -152,6 +152,8 @@ GitSkills identifies files by their git blob hash (`file_sha` is the SHA-1 of th
 export SKILL_WORK=~/gitskills/work_full SKILL_RESULTS=../paper/results_full
 python find_relatives.py path/to/my-skill/ --top 20 --out relatives.csv
 ```
+
+To query a skill that is already in the release, `export_skill.py` first writes it as a folder: `python export_skill.py <content hash or prefix> --out demo` (add `--db path/to/agent_skills_release.db` to export the exact original file).
 
 ## Part 4: response to the Phase 3 review
 
@@ -193,7 +195,7 @@ reports the agreement, the precision of the predicted links with a 95% confidenc
 - The labelling viewer shows complete skills; `03b_render_viewer.py` rebuilds it from `pairs.csv` without resampling.
 - Fenced code blocks are parsed as in CommonMark (fence length and indentation respected, unclosed fences run to the end).
 - The sample keeps each skill in at most two candidate pairs and each name in at most four; the 20 random pairs were drawn without the skill limit, so one skill appears in a third pair (P0044, P0145, P0096).
-- The version of the code and results reported in the Phase 3 paper is tagged `phase3`.
+- The version of the code and results reported in the Phase 3 paper is tagged `phase3`; the final (Phase 4) paper is tagged `phase4`.
 - Rerunning the sample pipeline on Linux with the pinned versions gives identical decisions for every baseline and for logistic regression; the tree models differ in one of 400 out-of-fold decisions (gradient boosting: P0141, random forest: P0297) because of floating-point differences between platforms, which moves the sample-scale F1 of gradient boosting from 0.944 to 0.950. All sample values used in the paper are identical.
 
 ## Data
@@ -203,4 +205,4 @@ GitSkills: Destefanis, Graziotin, Vaccargiu and Ortu, *GitSkills: A Dataset of A
 
 ## Use of AI tools
 
-We used an AI assistant (Claude Opus 5.5, Anthropic) for brainstorming the research direction; for searching the literature, which led us to the Skill Constellations study; for help in debugging the analysis scripts and assisting with the approach overview figure; for a review of labels and notes after the annotators had finished labelling, which changed some confidence values and notes but no labels; and for suggestions during the adjudication of disagreements, where the final decisions were ours. All labels were assigned by the authors, and the authors take full responsibility for the content of this paper. In Phase 4 we also used it to write the scripts of the new analyses and the find_relatives tool, which we tested and ran ourselves; to propose taxonomy sub-categories from our labelling notes, which the annotators confirmed or corrected.
+We used an AI assistant (Claude Opus 5.5, Anthropic) for brainstorming the research direction; for searching the literature, which led us to the Skill Constellations study; for help in debugging the analysis scripts and assisting with the approach overview figure; for a review of labels and notes after the annotators had finished labelling, which changed some confidence values and notes but no labels; for suggestions during the adjudication of disagreements, where the final decisions were ours; and for drafting parts of the paper's text from our results and notes, which we reviewed and edited. In Phase 4 we also used it to write the scripts of the new analyses and the `find_relatives` tool, which we tested and ran ourselves, and to propose taxonomy sub-categories from our labelling notes, which the annotators confirmed or corrected. All labels were assigned by the authors, and the authors take full responsibility for the content of the paper.
