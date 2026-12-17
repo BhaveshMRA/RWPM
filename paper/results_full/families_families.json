@@ -1,0 +1,24 @@
+[
+  {
+    "family": "A",
+    "size": 2671,
+    "links_inside": 10636,
+    "share_same_name": 0.7234862730349756,
+    "distinct_names": 411,
+    "distinct_owners": 62,
+    "occurrences": 6847,
+    "top_names": "similarweb-digitalrank-api-automation, zoho-mail-automation, appdrag-automation, zoho-invoice-automation, zoho-bigin-automation",
+    "decoy_pool": 43751
+  },
+  {
+    "family": "B",
+    "size": 1328,
+    "links_inside": 1566,
+    "share_same_name": 0.034482758620689655,
+    "distinct_names": 1278,
+    "distinct_owners": 17,
+    "occurrences": 1353,
+    "top_names": "tinybird, salesmate, google-tasks, revamp-crm, agencyzoom",
+    "decoy_pool": 11938
+  }
+]
