@@ -175,6 +175,19 @@ python 21_taxonomy_suggest.py --db ../gitskills-sample/agent_skills_sample.db   
 
 `paper/results/` holds only the files the compiled paper reads (see Setup).
 
+## Part 5: response to the Phase 4 review
+
+Precision of the links inside the two largest all-links families (the Composio integration catalog and a second catalog). Run from `code/` with the folders of the full-dataset run (Part 2; on the Mac of Part 4, `SKILL_WORK` is `../gitskills/work_full`):
+
+```bash
+export SKILL_WORK=~/gitskills/work_full SKILL_RESULTS=../paper/results_full
+python 15_validate_edges.py --make --families 2 --edges 20 --decoys 5 --kit families --id-prefix F --prefix ResFam
+# label labeling/families/sheet_<name>.csv with the usual rubric and viewer (labeling/families/html/index.html)
+python 15_validate_edges.py --score --kit families --prefix ResFam
+```
+
+`--make` rebuilds the all-links Louvain families exactly as step 7 does (it stops if their sizes differ from `rq3_top_families.csv`), draws 20 predicted links and up to 5 decoys (candidate pairs predicted not derived) from inside each of the two largest families, and writes the size, names and owners of each family to `families_families.json`. `--score` writes the precision per family, split by same and different names, to `families.json` and `macros_families.tex`; copy the macros file to `paper/results/`.
+
 ## Labelling
 
 **Gold set (400 pairs).** Every pair was labelled by two of us independently with the rubric in `labeling/GUIDELINES.md`, using the viewer in `labeling/html/`. A pair is *derived* when the two skills share distinctive content that is unlikely to be written twice independently (renamed and translated copies included); *template* when only generic scaffolding is shared; *unrelated* otherwise. Disagreements were settled in discussion (`labeling/adjudication.csv`).
@@ -205,4 +218,4 @@ GitSkills: Destefanis, Graziotin, Vaccargiu and Ortu, *GitSkills: A Dataset of A
 
 ## Use of AI tools
 
-We used an AI assistant (Claude Opus 5.5, Anthropic) for brainstorming the research direction; for searching the literature, which led us to the Skill Constellations study; for help in debugging the analysis scripts and assisting with the approach overview figure; for a review of labels and notes after the annotators had finished labelling, which changed some confidence values and notes but no labels; for suggestions during the adjudication of disagreements, where the final decisions were ours; and for drafting parts of the paper's text from our results and notes, which we reviewed and edited. In Phase 4 we also used it to write the scripts of the new analyses and the `find_relatives` tool, which we tested and ran ourselves, and to propose taxonomy sub-categories from our labelling notes, which the annotators confirmed or corrected. All labels were assigned by the authors, and the authors take full responsibility for the content of the paper.
+We used an AI assistant (Claude Opus 5.5, Anthropic) for brainstorming the research direction; for searching the literature, which led us to the Skill Constellations study; for help in debugging the analysis scripts and assisting with the approach overview figure; for a review of labels and notes after the annotators had finished labelling, which changed some confidence values and notes but no labels; for suggestions during the adjudication of disagreements, where the final decisions were ours; and for drafting parts of the paper's text from our results and notes, which we reviewed and edited. We also used it to write the scripts of the later analyses, including the check of the largest families, and the `find_relatives` tool, which we tested and ran ourselves; to propose taxonomy sub-categories from our labelling notes, which the annotators confirmed or corrected; and to suggest revisions of the text in response to the review. All labels were assigned by the authors, and the authors take full responsibility for the content of the paper.
