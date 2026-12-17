@@ -31,7 +31,7 @@ from common import ALL_FEATURES, LABEL_DIR, RESULTS, SEED, WORK
 ap = argparse.ArgumentParser()
 ap.add_argument("--make", action="store_true")
 ap.add_argument("--score", action="store_true")
-ap.add_argument("--annotators", default="Bhavesh,Abhishek,Mahima,Pratiksha")
+ap.add_argument("--annotators", default="A,B,C,D")
 ap.add_argument("--per-type", type=int, default=30)
 ap.add_argument("--kit", default="stress")
 args = ap.parse_args()

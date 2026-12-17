@@ -5,13 +5,13 @@
     "kappa_3class": 0.9461490996802603,
     "kappa_binary": 0.9687512206554432
   },
-  "Bhavesh+Abhishek": {
+  "A+B": {
     "n": 200,
     "agreement": 0.965,
     "kappa_3class": 0.9375418246709792,
     "kappa_binary": 0.9845201238390093
   },
-  "Mahima+Pratiksha": {
+  "C+D": {
     "n": 200,
     "agreement": 0.975,
     "kappa_3class": 0.9548675362188022,

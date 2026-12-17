@@ -6,7 +6,7 @@ Draws a stratified sample across similarity bands (plus random easy negatives), 
   labeling/html/index.html        side-by-side viewer, one page per pair
   labeling/GUIDELINES.md          the labeling rubric
 
-Usage: python 03_sample_pairs.py --annotators Bhavesh,Abhishek,Mahima,Pratiksha
+Usage: python 03_sample_pairs.py --annotators A,B,C,D
 """
 import argparse
 import difflib

@@ -39,7 +39,7 @@ from common import ALL_FEATURES, LABEL_DIR, RESULTS, SEED, WORK
 ap = argparse.ArgumentParser()
 ap.add_argument("--make", action="store_true")
 ap.add_argument("--score", action="store_true")
-ap.add_argument("--annotators", default="Bhavesh,Abhishek,Mahima,Pratiksha")
+ap.add_argument("--annotators", default="A,B,C,D")
 ap.add_argument("--negatives", default="B0:6,B1:4,B2:12,B3:12,B4:12,B5:14", help="pairs predicted not derived per band")
 ap.add_argument("--positives", type=int, default=20, help="pairs predicted derived, mixed in for blinding")
 ap.add_argument("--kit", default="recall")

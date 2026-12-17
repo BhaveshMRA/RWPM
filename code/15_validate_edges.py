@@ -1,6 +1,6 @@
 """Step 15 - Manual validation of predicted derivation links.
 
-  python 15_validate_edges.py --make --annotators Bhavesh,Abhishek,Mahima,Pratiksha
+  python 15_validate_edges.py --make --annotators A,B,C,D
   (label the sheets in labeling/validation/, as for the gold set)
   python 15_validate_edges.py --score
 
@@ -48,7 +48,7 @@ from common import ALL_FEATURES, LABEL_DIR, RESULTS, SEED, WORK, fmt_int, fmt_pc
 ap = argparse.ArgumentParser()
 ap.add_argument("--make", action="store_true")
 ap.add_argument("--score", action="store_true")
-ap.add_argument("--annotators", default="Bhavesh,Abhishek,Mahima,Pratiksha")
+ap.add_argument("--annotators", default="A,B,C,D")
 ap.add_argument("--edges", type=int, default=80)
 ap.add_argument("--decoys", type=int, default=40)
 ap.add_argument("--kit", default="validation", help="kit folder under labeling/ (use a new name for a new round)")
