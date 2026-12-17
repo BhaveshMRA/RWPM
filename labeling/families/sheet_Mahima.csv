@@ -1,26 +1,26 @@
 pair_id,label,confidence,note
-F001,,,
-F003,,,
-F005,,,
-F007,,,
-F009,,,
-F011,,,
-F013,,,
-F015,,,
-F017,,,
-F019,,,
-F021,,,
-F023,,,
-F025,,,
-F027,,,
-F029,,,
-F031,,,
-F033,,,
-F035,,,
-F037,,,
-F039,,,
-F041,,,
-F043,,,
-F045,,,
-F047,,,
-F049,,,
+F001,T,3,Same Membrane template with different application-specific content.
+F003,T,3,Same Composio automation template for different toolkits.
+F005,T,3,Shared Membrane boilerplate with different application entities and workflows.
+F007,T,3,Same Composio template; Skill A includes additional fallback instructions.
+F009,T,3,Shared Membrane integration template with different application-specific content.
+F011,T,3,Same Membrane template for different applications.
+F013,T,2,Similar descriptions and shared Membrane template but different application-specific actions.
+F015,D,3,Identical Docmosis automation skills across different repositories.
+F017,T,3,Same Composio template and fallback instructions for different toolkits.
+F019,D,3,Same Dromo automation skill; Skill B includes additional fallback instructions.
+F021,D,3,Identical Zyte API automation skills across different repositories.
+F023,D,3,Identical Workiom automation skills across different repositories.
+F025,T,3,Shared Membrane template with different application-specific content.
+F027,D,3,Identical 2chat automation content with a minor skill name change.
+F029,D,3,Identical Files Com automation skills across different repositories.
+F031,D,3,Same Ascora automation skill with an additional description sentence in Skill A.
+F033,T,3,Shared Membrane template with different application entities and CLI invocation methods.
+F035,T,3,Same Membrane template with different application-specific content.
+F037,T,3,Same Composio template for different toolkits; Skill A includes additional fallback instructions.
+F039,D,3,Identical Bolna automation skills across different repositories.
+F041,T,3,Same Composio automation template for different calendar toolkits.
+F043,D,3,Identical Brex automation skills across different repositories.
+F045,D,3,Identical Beamer automation content with minor formatting differences.
+F047,T,3,Same Composio template for different toolkits; Skill B includes additional fallback instructions.
+F049,T,3,Shared Membrane template with different application-specific entities and connection methods.

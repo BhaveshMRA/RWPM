@@ -1,26 +1,26 @@
 pair_id,label,confidence,note
-F000,,,
-F002,,,
-F004,,,
-F006,,,
-F008,,,
-F010,,,
-F012,,,
-F014,,,
-F016,,,
-F018,,,
-F020,,,
-F022,,,
-F024,,,
-F026,,,
-F028,,,
-F030,,,
-F032,,,
-F034,,,
-F036,,,
-F038,,,
-F040,,,
-F042,,,
-F044,,,
-F046,,,
-F048,,,
+F000,T,3,Same Membrane CLI wrapper text; different apps
+F002,D,3,Same apex27 skill in two repos; text matches where read
+F004,T,3,Same Membrane CLI wrapper text; different apps
+F006,T,3,Same Membrane CLI wrapper text; different apps
+F008,T,3,Same Membrane CLI wrapper text; different apps
+F010,T,3,Same Membrane CLI wrapper text; different apps
+F012,T,3,Same Membrane CLI wrapper text; different apps
+F014,T,3,Same Membrane CLI wrapper text; different apps
+F016,T,3,Same Membrane CLI wrapper text; different apps
+F018,T,3,Same Composio/Rube wrapper text; different toolkits
+F020,D,3,Same affinity skill in two repos; text matches where read
+F022,T,3,Same Membrane CLI wrapper text; different apps
+F024,T,3,Same Membrane CLI wrapper text; different apps
+F026,T,3,Same Membrane CLI wrapper text; different apps
+F028,T,3,Same Membrane CLI wrapper text; different apps
+F030,T,3,Same Composio/Rube wrapper text; different toolkits
+F032,T,3,Same Composio/Rube wrapper text; different toolkits
+F034,T,3,Same Composio/Rube wrapper text; different toolkits
+F036,D,2,Same Workable toolkit skill; B is a longer version
+F038,D,2,Same Leiga toolkit skill; B is a longer version
+F040,D,3,Same Documint skill; B adds a use-when line to the description
+F042,T,3,Same Membrane CLI wrapper text; different apps
+F044,T,3,Same Membrane CLI wrapper text; different apps
+F046,T,3,Same Membrane CLI wrapper text; different apps
+F048,T,3,Same Membrane CLI wrapper text; different apps

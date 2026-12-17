@@ -1,26 +1,26 @@
 pair_id,label,confidence,note
-F001,,,
-F003,,,
-F005,,,
-F007,,,
-F009,,,
-F011,,,
-F013,,,
-F015,,,
-F017,,,
-F019,,,
-F021,,,
-F023,,,
-F025,,,
-F027,,,
-F029,,,
-F031,,,
-F033,,,
-F035,,,
-F037,,,
-F039,,,
-F041,,,
-F043,,,
-F045,,,
-F047,,,
-F049,,,
+F001,T,3,Shared Membrane integration scaffold. Perigon and PlexTrac have distinct service-specific instructions.
+F003,T,3,"Shared Rube/Composio discovery and execution scaffold for different toolkits, Veo and Zoho Bigin."
+F005,T,3,Shared Membrane connection and action scaffold for insurance and HR integrations.
+F007,T,3,Shared Rube/Composio workflow for OpenWeather and Kit. The OpenWeather version adds service-specific guidance.
+F009,T,3,Shared Membrane setup and action scaffold for Perspectium and Clio Manage.
+F011,T,3,Shared Membrane integration scaffold for Coterie Insurance and Gigalixir.
+F013,T,3,"Shared Membrane workflow and generic entity wording. Coperniq describes datasets and jobs, while Jellyreach describes campaigns and audiences."
+F015,D,3,Both retain the same Docmosis-specific integration text and toolkit details. The visible texts match.
+F017,T,3,Shared Rube/Composio scaffold for NASA data and sports odds.
+F019,D,3,Both retain the same Dromo toolkit instructions. One adds guidance on when to use the skill and what to do if it fails.
+F021,D,3,Both preserve the same Zyte API toolkit workflow. The visible difference is a trailing blank line.
+F023,D,3,Both preserve the same Workiom-specific integration text and toolkit details. The visible texts match.
+F025,T,3,Shared Membrane connection and action scaffold for Xperiencify and Perigon.
+F027,D,3,Both preserve the same 2chat toolkit instructions. One name has an extra leading hyphen.
+F029,D,3,Both preserve the same Files.com toolkit workflow. The visible difference is a trailing blank line.
+F031,D,3,Both preserve the same Ascora toolkit instructions. One version shortens the description.
+F033,T,3,Shared Membrane connection and action scaffold. Teamioo and Perigon target separate services.
+F035,T,3,"Shared Membrane integration scaffold for Shoprocket and Perigon, with separate service-specific actions."
+F037,T,3,Shared Rube/Composio setup and execution scaffold for Teamcamp and Y Gy.
+F039,D,3,Both preserve the same Bolna-specific integration text and toolkit details. The visible texts match.
+F041,T,3,Shared Rube/Composio scheduling scaffold. CalendarHero and Cal use different toolkits.
+F043,D,3,Both preserve the same Brex-specific integration text and toolkit details. The visible texts match.
+F045,D,3,Both preserve the same Beamer toolkit workflow. The visible difference is a blank line.
+F047,T,3,"Shared Rube/Composio scaffold for npm and eSputnik, with different toolkit targets."
+F049,T,3,"Shared Membrane integration scaffold for Decentro and Coterie Insurance, with separate service operations."

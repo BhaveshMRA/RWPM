@@ -1,26 +1,26 @@
 pair_id,label,confidence,note
-F000,,,
-F002,,,
-F004,,,
-F006,,,
-F008,,,
-F010,,,
-F012,,,
-F014,,,
-F016,,,
-F018,,,
-F020,,,
-F022,,,
-F024,,,
-F026,,,
-F028,,,
-F030,,,
-F032,,,
-F034,,,
-F036,,,
-F038,,,
-F040,,,
-F042,,,
-F044,,,
-F046,,,
-F048,,,
+F000,T,3,Membrane CLI catalog wrapper (B the older openclaw-marketplace variant): shared install/auth/action-search lines; apps differ (SiteSpeakAI vs Retailed)
+F002,D,3,"Same Composio Rube skill for the same toolkit (apex27): all 43 long lines identical, no marked change in the diff; hash differs only in whitespace or line endings"
+F004,T,3,Membrane CLI catalog wrapper: A uses an older template version (connect --connectorKey); apps differ (Coterie Insurance vs OutSystems)
+F006,T,3,Membrane CLI catalog wrapper: shared setup boilerplate; apps differ (Coterie Insurance vs Comeet)
+F008,T,3,Membrane CLI catalog wrapper: shared setup boilerplate; apps differ (2Chat vs Coterie Insurance)
+F010,T,3,Membrane CLI catalog wrapper: shared setup boilerplate; apps differ (Coterie Insurance vs Currencycloud)
+F012,T,3,Membrane CLI catalog wrapper: 50 shared setup lines; apps differ (TeleSign vs Y.gy); B's overview is generator filler ('I don't have enough information about that app')
+F014,T,3,Membrane CLI catalog wrapper: similar-sounding names but different apps (Paragon CDP vs Perigon news API); only setup lines shared
+F016,T,3,Membrane CLI catalog wrapper: shared setup boilerplate; apps differ (Coterie Insurance vs WebinarJam)
+F018,T,3,Composio Rube MCP wrapper: the usual 31 boilerplate lines shared; toolkits differ (Chaser vs Y Gy)
+F020,D,3,Same Composio Rube skill for the same toolkit (affinity): all 43 long lines identical; only one blank line differs
+F022,T,3,Membrane CLI catalog wrapper: shared setup boilerplate; apps differ (Dashlane vs Coterie Insurance)
+F024,T,3,Membrane CLI catalog wrapper: shared setup boilerplate; apps differ (Coterie Insurance vs CommBox)
+F026,T,3,Membrane CLI catalog wrapper: shared setup boilerplate; apps differ (Coterie Insurance vs Brikl)
+F028,T,3,Membrane CLI catalog wrapper: shared setup boilerplate; apps differ (Coterie Insurance vs Carto)
+F030,T,3,Composio Rube MCP wrapper: the usual 31 boilerplate lines shared; toolkits differ (L2s vs Apaleo)
+F032,T,3,Composio Rube MCP wrapper: the usual 31 boilerplate lines shared; toolkits differ (Qualaroo vs NPM)
+F034,T,3,"Composio Rube MCP wrapper: same vendor but different toolkits (zoho_inventory vs zoho); only the usual 31 boilerplate lines shared, as in other different-toolkit pairs"
+F036,D,3,"Same Composio Rube skill for the same toolkit (workable): all 43 lines of A in B; B adds the APEX stub sections (Why This Skill Exists, integrations.composio.meta)"
+F038,D,3,"Same Composio Rube skill for the same toolkit (leiga, toolkits: [""leiga""]): all 42 lines of A in B; B adds the APEX stub sections"
+F040,D,3,Same Composio Rube skill for the same toolkit (documint): 42 of 43 lines identical; B extends the description ('Use when you need help with documint automation')
+F042,T,3,Membrane CLI catalog wrapper: 50 shared setup lines; apps differ (Jellyreach vs Raet); B's overview is generator filler ('I don't have enough information about Raet')
+F044,T,3,Membrane CLI catalog wrapper: shared setup boilerplate; apps differ (Coterie Insurance vs KickFire)
+F046,T,3,Membrane CLI catalog wrapper: shared setup boilerplate; apps differ (Pushpay vs Coterie Insurance)
+F048,T,3,Membrane CLI catalog wrapper (A the older openclaw-marketplace variant): shared setup lines; apps differ (noCRM.io vs CommerceHQ)
